@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: mergekit
+Version: 0.0.4.1
+Summary: Tools for merging pre-trained large language models
+Author-email: Charles Goddard <chargoddard@gmail.com>
+License: LGPL-3.0-or-later
+Project-URL: repository, https://github.com/cg123/mergekit
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: torch>=2.0.0
+Requires-Dist: tqdm==4.66.1
+Requires-Dist: click==8.1.7
+Requires-Dist: safetensors==0.4.1
+Requires-Dist: accelerate==0.25.0
+Requires-Dist: pydantic==2.5.3
+Requires-Dist: immutables==0.20
+Requires-Dist: transformers
+Requires-Dist: huggingface_hub
+Requires-Dist: peft
+Requires-Dist: typing-extensions
+Requires-Dist: sentencepiece
+Requires-Dist: protobuf
+Provides-Extra: dev
+Requires-Dist: black~=23.11.0; extra == "dev"
+Requires-Dist: isort~=5.12.0; extra == "dev"
+Requires-Dist: pre-commit~=3.5.0; extra == "dev"
+Provides-Extra: test
+Requires-Dist: pytest~=7.4.4; extra == "test"
+Dynamic: license-file
+
+## [mergekit](https://github.com/arcee-ai/mergekit)
